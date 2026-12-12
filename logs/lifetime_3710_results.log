@@ -1,0 +1,45 @@
+Quokka3 core version 2.4.6 (restricted free version)
+(c) 2024 Andreas Fell
+simulation started at Sat Dec 12 15:33:31 2026
+mesh size = 304 elements
+generation current density Jg = 40.2 mA/cm2
+starting automatic light JV-curve ...
+starting open circuit finding ...
+iteration 1: Vterm = 0.6889 V, Jterm = 35.36 mA/cm2
+iteration 2: Vterm = 0.6668 V, Jterm = 12 mA/cm2
+iteration 3: Vterm = 0.6538 V, Jterm = 0.6401 mA/cm2
+iteration 4: Vterm = 0.653 V, Jterm = 2.817e-3 mA/cm2
+Voc = 0.653 V
+open circuit finding finished
+starting MPP finding ...
+iteration 1: Vterm = 0.6416 V, Power = 5.398 mW/cm2
+iteration 2: Vterm = 0.6268 V, Power = 10.87 mW/cm2
+iteration 3: Vterm = 0.5976 V, Power = 17.54 mW/cm2
+iteration 4: Vterm = 0.5691 V, Power = 20.19 mW/cm2
+iteration 5: Vterm = 0.5414 V, Power = 20.64 mW/cm2
+iteration 6: Vterm = 0.5141 V, Power = 20.13 mW/cm2
+iteration 7: Vterm = 0.5422 V, Power = 20.65 mW/cm2
+iteration 8: Vterm = 0.5462 V, Power = 20.66 mW/cm2
+iteration 9: Vterm = 0.546 V, Power = 20.66 mW/cm2
+iteration 10: Vterm = 0.5462 V, Power = 20.66 mW/cm2
+eta = 20.66 %
+MPP finding finished
+starting Jsc finding ...
+iteration 1: Vterm = 0.5033 V, Jterm = -39.36 mA/cm2, Jsc = 39.82 mA/cm2
+iteration 2: Vterm = 0.4714 V, Jterm = -39.63 mA/cm2, Jsc = 39.77 mA/cm2
+iteration 3: Vterm = 0.4458 V, Jterm = -39.7 mA/cm2, Jsc = 39.76 mA/cm2
+iteration 4: Vterm = 0.4246 V, Jterm = -39.73 mA/cm2, Jsc = 39.75 mA/cm2
+Jsc = 39.75 mA/cm2
+Jsc finding finished
+FF = 79.58 %
+automatic light JV-curve finished
+Voc = 0.653 V
+Jsc = 39.75 mA/cm2
+FF = 79.58 %
+eta = 20.66 %
+Vmpp = 0.5462 V
+Jmpp = 37.82 mA/cm2
+Pmpp = 20.66 mW/cm2
+Jgen = 40.2 mA/cm2
+RsLoss = 0.8385 Ohmcm2
+all finished at Sat Dec 12 15:33:32 2026

@@ -1,0 +1,12 @@
+Baseline: Voc 650.9 mV, Jsc 39.67 mA/cm2, FF 79.1 %, eta 20.42 %
+
+Efficiency gain when a loss is removed (% absolute):
+  no_front_J0: +0.78
+  no_series_resistance: +0.36
+  no_rear_contact_J0: +0.35
+  no_bulk_recombination: +0.26
+  no_rear_passivation_J0: +0.04
+
+lifetime: eta 19.07 to 20.66 %, highest at 3710 us
+thickness: eta 20.23 to 20.45 %, highest at 220 um
+rear_pitch: eta 20.18 to 20.42 %, highest at 850 um
